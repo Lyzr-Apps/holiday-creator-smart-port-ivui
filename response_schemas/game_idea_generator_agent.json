@@ -1,0 +1,47 @@
+{
+  "agent_id": "6999579ef67b8495c7543b31",
+  "agent_name": "Game Idea Generator Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "games": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "name": { "type": "string" },
+            "type": { "type": "string" },
+            "playerCount": { "type": "string" },
+            "estimatedTime": { "type": "string" },
+            "description": { "type": "string" },
+            "rules": { "type": "array", "items": { "type": "string" } },
+            "setupSteps": { "type": "array", "items": { "type": "string" } },
+            "materials": { "type": "array", "items": { "type": "string" } },
+            "difficulty": { "type": "string" },
+            "variations": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "name": { "type": "string" },
+                  "description": { "type": "string" }
+                },
+                "required": ["name", "description"],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": ["name", "type", "playerCount", "estimatedTime", "description", "rules", "setupSteps", "materials", "difficulty", "variations"],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": ["games"],
+    "additionalProperties": false
+  },
+  "sample_fields": ["games"],
+  "notes": "Returns array of game objects. Access via result.response.result.games"
+}

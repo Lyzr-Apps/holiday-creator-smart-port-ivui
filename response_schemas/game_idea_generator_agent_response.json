@@ -1,0 +1,62 @@
+{
+  "agent_name": "Game Idea Generator Agent",
+  "agent_id": "6999579ef67b8495c7543b31",
+  "description": "Generates creative storytelling and drawing game ideas tailored to the user's holiday context, group size, location, and preferences. Provides complete game rules, required materials, setup instructions, difficulty levels, and fun variations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "games": [
+      {
+        "name": "string",
+        "type": "string",
+        "playerCount": "string",
+        "estimatedTime": "string",
+        "description": "string",
+        "rules": [
+          "string"
+        ],
+        "setupSteps": [
+          "string"
+        ],
+        "materials": [
+          "string"
+        ],
+        "difficulty": "string",
+        "variations": [
+          {
+            "name": "string",
+            "description": "string"
+          }
+        ]
+      }
+    ]
+  },
+  "example_response": {
+    "games": [
+      {
+        "name": "sample string",
+        "type": "sample string",
+        "playerCount": "sample string",
+        "estimatedTime": "sample string",
+        "description": "sample string",
+        "rules": [
+          "sample string"
+        ],
+        "setupSteps": [
+          "sample string"
+        ],
+        "materials": [
+          "sample string"
+        ],
+        "difficulty": "sample string",
+        "variations": [
+          {
+            "name": "sample string",
+            "description": "sample string"
+          }
+        ]
+      }
+    ]
+  }
+}

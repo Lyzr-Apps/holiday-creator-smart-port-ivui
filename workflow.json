@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Trip Context",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "game_idea_agent",
+      "type": "Agent",
+      "label": "Game Idea Generator Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Game Ideas Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "game_idea_agent"
+    },
+    {
+      "source": "game_idea_agent",
+      "target": "output_node"
+    }
+  ]
+}
